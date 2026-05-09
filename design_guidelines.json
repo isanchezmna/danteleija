@@ -1,0 +1,103 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Hybrid - Organic & Earthy + Jewel & Luxury",
+  "brand_identity": {
+    "name": "Dante Leija",
+    "role": "Clinical Psychologist & Corporate Consultant",
+    "tone": "Serious, elegant, professional, human, approachable"
+  },
+  "colors": {
+    "base_dark": "#0B2F46",
+    "secondary_dark": "#2B2E32",
+    "brand_accent": "#3F6F8F",
+    "soft_accent": "#E8C9D3",
+    "light_neutral": "#F3F4F6",
+    "text_main": "#111827",
+    "text_light": "#FAFAF7",
+    "premium_accent": "#A7A9AC"
+  },
+  "color_usage_rules": {
+    "hero": {
+      "background": "#0B2F46",
+      "text": "#FAFAF7",
+      "primary_button": "#3F6F8F",
+      "secondary_button_border": "#E8C9D3"
+    },
+    "content_sections": {
+      "background": "#F3F4F6",
+      "text": "#111827",
+      "titles": "#0B2F46",
+      "details_links": "#3F6F8F"
+    },
+    "cards": {
+      "background": "#FFFFFF",
+      "border": "#A7A9AC",
+      "title": "#0B2F46",
+      "badge_accent": "#E8C9D3"
+    }
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Work Sans",
+    "hierarchy": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-[#FAFAF7]",
+      "h2": "text-3xl md:text-4xl font-medium tracking-tight text-[#0B2F46]",
+      "h3": "text-2xl font-medium text-[#0B2F46]",
+      "body": "text-base md:text-lg text-[#111827] leading-relaxed",
+      "overline": "text-sm font-semibold uppercase tracking-[0.2em] text-[#3F6F8F]"
+    }
+  },
+  "layout_patterns": {
+    "hero": "Split-screen or centered heavy layout. Must clearly present the two CTAs side-by-side or stacked on mobile.",
+    "persona_section": "Organic asymmetrical layout. Focus on the human element, soft imagery, and clear steps to start.",
+    "empresa_section": "Bento Grid or structured cards. Highly organized, reflecting institutionalization and corporate clarity.",
+    "spacing": "Generous (p-12, p-24) to allow breathing room and convey premium quality."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#3F6F8F] hover:bg-[#0B2F46] text-[#FAFAF7] rounded-md px-6 py-3 transition-colors shadow-sm",
+      "secondary": "bg-transparent border border-[#E8C9D3] text-[#E8C9D3] hover:bg-[#E8C9D3] hover:text-[#0B2F46] rounded-md px-6 py-3 transition-colors",
+      "accent": "bg-[#E8C9D3] text-[#0B2F46] hover:bg-[#3F6F8F] hover:text-[#FAFAF7] rounded-md px-6 py-3 transition-colors"
+    },
+    "inputs": "bg-white border border-[#A7A9AC] focus:border-[#3F6F8F] focus:ring-1 focus:ring-[#3F6F8F] rounded-md px-4 py-2"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "portrait",
+        "description": "Dante Leija - Professional Portrait Placeholder",
+        "url": "https://images.unsplash.com/photo-1657727534530-fcb5d2002c2a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtYWxlJTIwcHN5Y2hvbG9naXN0fGVufDB8fHx8MTc3ODM1NzgxMXww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "therapy_section",
+        "description": "Warm therapy session setting",
+        "url": "https://images.unsplash.com/photo-1637245048732-adf1a547835e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHx0aGVyYXB5JTIwc2Vzc2lvbnxlbnwwfHx8fDE3NzgzNTc4MTF8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "corporate_section",
+        "description": "Corporate team meeting for CEO Learning",
+        "url": "https://images.pexels.com/photos/7794060/pexels-photo-7794060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "book_mockup",
+        "description": "PDF Book 'Libro de juntas efectivas' mockup",
+        "url": "https://images.unsplash.com/photo-1637754614390-11539bca3578?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwYnVzaW5lc3MlMjBib29rJTIwY292ZXJ8ZW58MHx8fHwxNzc4MzU3ODEyfDA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure sufficient contrast, especially with #FAFAF7 text over #0B2F46.",
+    "testing_attributes": "All interactive elements MUST include data-testid (e.g., data-testid='cta-persona', data-testid='cta-empresa', data-testid='contact-form-submit')."
+  },
+  "instructions_to_main_agent": [
+    "Implement a marketing-style landing page using Tailwind CSS.",
+    "Adhere strictly to the color mappings provided (e.g., Hero background MUST be #0B2F46, text #FAFAF7).",
+    "Section 1: Hero with dual path CTAs.",
+    "Section 2: Persona (Therapy context). Do NOT mention CEO Learning here.",
+    "Section 3: Empresa (CEO Learning). Include the lead capture form for the PDF.",
+    "Use framer-motion for smooth section transitions.",
+    "Use lucide-react for iconography.",
+    "All components must be responsive. Mobile-first design.",
+    "Do not use generic fonts like Inter or Roboto. Apply Outfit and Work Sans."
+  ]
+}
