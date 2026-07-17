@@ -15,9 +15,8 @@ import { toast } from "sonner";
 import { submitLead } from "@/lib/api";
 import { Download, CheckCircle2 } from "lucide-react";
 
-const PDF_URL =
-  "https://customer-assets.emergentagent.com/job_bienestar-laboral/artifacts/subx3h4e_MANUAL%20PARA%20JUNTAS%20EFECTIVAS.pdf";
-const PDF_FILENAME = "Manual-para-Juntas-Efectivas-Dante-Leija.pdf";
+const PDF_URL = "/docs/pecados-de-un-jefe.pdf";
+const PDF_FILENAME = "Pecados-de-un-jefe.pdf";
 
 export default function LeadCaptureDialog({ trigger }) {
   const [open, setOpen] = useState(false);

@@ -1,0 +1,51 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: danteleija-backend
+    restart: unless-stopped
+    env_file:
+      - .env.prod
+    expose:
+      - "8001"
+    networks:
+      - dante_net
+    security_opt:
+      - no-new-privileges:true
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        REACT_APP_BACKEND_URL: ${REACT_APP_BACKEND_URL}
+    container_name: danteleija-frontend
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks:
+      - dante_net
+    security_opt:
+      - no-new-privileges:true
+
+  nginx:
+    image: nginx:alpine
+    container_name: danteleija-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf.prod:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - dante_net
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  dante_net:
+    name: danteleija-network
+    driver: bridge

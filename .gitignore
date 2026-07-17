@@ -97,3 +97,17 @@ credentials.json
 *.pem
 *.key
 .credentials
+
+# Producción y secretos
+.env.prod
+ssl/
+cert-validation/
+
+# Respaldos locales
+*.bak
+*.bak-*
+*.fix-backup
+
+# Configuración local de producción
+docker-compose.prod.yml.bak
+nginx.conf.prod.bak-http

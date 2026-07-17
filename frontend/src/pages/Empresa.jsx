@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -13,7 +14,6 @@ import {
 } from "lucide-react";
 import ContactDialog from "@/components/ContactDialog";
 import LeadCaptureDialog from "@/components/LeadCaptureDialog";
-
 const CORPORATE_IMAGE =
   "https://images.pexels.com/photos/7794060/pexels-photo-7794060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940";
 const BOOK_IMAGE =
@@ -93,6 +93,10 @@ const SERVICES = [
 ];
 
 export default function Empresa() {
+  useEffect(() => {
+    document.title = "Recursos Humanos | CEO Learning";
+  }, []);
+
   return (
     <main data-testid="empresa-page" className="bg-pearl">
       {/* Header */}
@@ -262,17 +266,19 @@ export default function Empresa() {
               <BookOpen size={14} /> Regalo profesional
             </p>
             <h2 className="mt-4 font-display text-3xl md:text-4xl lg:text-5xl text-deep leading-tight">
-              Libro: <span className="italic text-steel">Juntas efectivas.</span>
+	      Libro: <span className="italic">Los Pecados de un Jefe.</span>
             </h2>
             <p className="mt-5 text-ink/75 text-lg leading-relaxed max-w-xl">
-              Una guía corta y práctica para convertir las reuniones en
-              decisiones reales — y dejar de perder horas de productividad
-              cada semana.
+	      Muchos problemas de clima laboral, rotación y bajo desempeño tienen su
+	      origen en prácticas de liderazgo que suelen pasar desapercibidas. Este
+	      libro reúne los errores más comunes que cometen los líderes y ofrece
+	      recomendaciones claras para corregirlos antes de que afecten a las
+	      personas y a la organización.
             </p>
             <ul className="mt-6 space-y-2 text-ink/75">
-              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Estructura clara para juntas semanales</li>
-              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Acuerdos accionables y trazables</li>
-              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Aplicable desde la próxima reunión</li>
+              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Identifica conductas que deterioran el liderazgo</li>
+              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Mejora la comunicación y el compromiso del equipo</li>
+              <li className="flex gap-2"><Check size={16} className="text-steel mt-1 shrink-0" /> Recomendaciones aplicables en cualquier organización</li>
             </ul>
 
             <div className="mt-10">
@@ -288,7 +294,7 @@ export default function Empresa() {
                 }
               />
               <p className="mt-3 text-xs text-ink/50">
-                Te lo envío al correo. Cero spam.
+                Te lo envío al correo. Sin spam.
               </p>
             </div>
           </div>

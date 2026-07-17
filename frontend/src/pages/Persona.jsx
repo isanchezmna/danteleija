@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Video, MapPin, ArrowLeft, Check } from "lucide-react";
 import ContactDialog from "@/components/ContactDialog";
@@ -32,6 +33,10 @@ const STEPS = [
 ];
 
 export default function Persona() {
+  useEffect(() => {
+    document.title = "Salud emocional | Dante Leija";
+  }, []);
+
   return (
     <main data-testid="persona-page" className="bg-pearl">
       {/* Header strip */}

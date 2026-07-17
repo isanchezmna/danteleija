@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Mail } from "lucide-react";
 
@@ -5,6 +6,10 @@ const PORTRAIT =
   "https://customer-assets.emergentagent.com/job_bienestar-laboral/artifacts/ds76xo0j_ProyectDL_v2.png";
 
 export default function Home() {
+  useEffect(() => {
+    document.title = "Dante Leija | Salud emocional";
+  }, []);
+
   return (
     <main data-testid="home-page" className="min-h-screen bg-deep text-cream">
       {/* HERO */}
